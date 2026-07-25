@@ -1,6 +1,6 @@
 # Hub — Mission Control
 
-Personal "who's working on what, right now, and what did they figure out" dashboard for Sahid + Ash, across all their projects. Live presence + AI session summaries + commit feed. Standalone app — BullSense etc. are *tracked by* it, never coupled to it.
+Personal "who's working on what, right now, and what did they figure out" dashboard for Sahid + Ansh, across all their projects. Live presence + AI session summaries + commit feed. Standalone app — BullSense etc. are *tracked by* it, never coupled to it.
 
 ## First session in this repo
 

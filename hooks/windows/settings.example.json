@@ -1,0 +1,27 @@
+{
+  "//": "Windows. Merge into %USERPROFILE%\\.claude\\settings.json. Copy the two .ps1 scripts to %USERPROFILE%\\.claude\\hooks\\. Set HUB_URL and HUB_HOOK_KEY as user environment variables (setx). HUB_HOOK_KEY is YOUR personal key, never committed.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"%USERPROFILE%\\.claude\\hooks\\session-start.ps1\""
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"%USERPROFILE%\\.claude\\hooks\\session-end.ps1\""
+          }
+        ]
+      }
+    ]
+  }
+}
